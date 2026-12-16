@@ -1,0 +1,6 @@
+{
+  "name": "CPlanning Construction & Business",
+  "description": "Empresa de construcción, diseño arquitectónico y consultoría inmobiliaria en Baja California Sur: La Paz, Los Cabos, Todos Santos, Los Barriles y El Sargento.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
